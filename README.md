@@ -1,18 +1,18 @@
 # Python FastAPI
 
-This intentionally vulnerable FastAPI lab uses Docker Hardened Images for Python 3.12. The development stage installs dependencies. The non-root runtime serves the app on port 8080. Keep the lab accessible only on localhost.
+This intentionally vulnerable FastAPI lab uses Docker Hardened Images for Python 3.15. The development stage installs dependencies. The non-root runtime serves the app on port 8080. Keep the lab accessible only on localhost.
 
 ## Requirements
 
 - Docker
-- Python 3.12+
+- Python 3.15+
 - FastAPI
 - Uvicorn
 
 ## Features
 
 - **Dockerized FastAPI application**: A containerized setup for easy deployment.
-- **Python 3.12.5 runtime**: Uses the latest stable Python version as a base.
+- **Python 3.15 runtime**: Uses the latest stable Python version as a base.
 - **Efficient package installation**: Installs required dependencies via `requirements.txt`.
 
 ## Project Structure

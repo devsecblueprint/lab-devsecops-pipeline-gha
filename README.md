@@ -1,18 +1,18 @@
 # Python FastAPI
 
-This project sets up a simple FastAPI application (with some vulnerabilites) within a Docker container. It uses the official Python runtime and includes all necessary configurations to deploy a FastAPI app with Docker. The container will expose the app on port 80 and automatically run the FastAPI app on startup.
+This intentionally vulnerable FastAPI lab uses Docker Hardened Images for Python 3.15. The development stage installs dependencies. The non-root runtime serves the app on port 8080. Keep the lab accessible only on localhost.
 
 ## Requirements
 
 - Docker
-- Python 3.12+
+- Python 3.15+
 - FastAPI
 - Uvicorn
 
 ## Features
 
 - **Dockerized FastAPI application**: A containerized setup for easy deployment.
-- **Python 3.12.5 runtime**: Uses the latest stable Python version as a base.
+- **Python 3.15 runtime**: Uses the latest stable Python version as a base.
 - **Efficient package installation**: Installs required dependencies via `requirements.txt`.
 
 ## Project Structure
@@ -53,17 +53,17 @@ docker build -t python-fastapi .
 After the image is built, run the container:
 
 ```bash
-docker run -d -p 80:80 python-fastapi
+docker run -d -p 127.0.0.1:8080:8080 python-fastapi
 ```
 
-This command will run the FastAPI app on port 80 of your localhost.
+This command will run the FastAPI app on port 8080 of your localhost.
 
 ### 4. Access the app
 
 Once the container is running, you can access the FastAPI application by navigating to:
 
 ```
-http://localhost:80
+http://localhost:8080
 ```
 
 ## Dependencies
